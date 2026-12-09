@@ -53,6 +53,11 @@ cr:
     migrations: {}
     liveUpdateConfiguration: {}
     evictionStrategy: ""
+    ## Default guest CPU model for VMIs that do not set spec.domain.cpu.model.
+    ## A named model also pins launcher pods to nodes labelled
+    ## cpu-model.node.kubevirt.io/<model>=true (e.g. EPYC-v4 keeps VMs on AMD).
+    ## Empty = KubeVirt default (host-model).
+    cpuModel: ""
     permittedHostDevices: {}
     ## Seccomp profile for virt-launcher pods.
     ## Example (kubevirt/kubevirt.json is the profile virt-handler installs on nodes):

@@ -40,6 +40,9 @@ spec:
     {{- with .Values.cr.configuration.evictionStrategy }}
     evictionStrategy: {{ . }}
     {{- end }}
+    {{- with .Values.cr.configuration.cpuModel }}
+    cpuModel: {{ . | quote }}
+    {{- end }}
     {{- with .Values.cr.configuration.permittedHostDevices }}
     permittedHostDevices:
       {{- toYaml . | nindent 6 }}
