@@ -376,6 +376,12 @@
                 "External"
               ]
             },
+            "cpuModel": {
+              "title": "CPU Model",
+              "description": "Default guest CPU model for VMIs that do not set one (e.g. host-model, host-passthrough, EPYC-v4). Empty = KubeVirt default.",
+              "type": "string",
+              "default": ""
+            },
             "permittedHostDevices": {
               "title": "Permitted Host Devices",
               "description": "Host devices (PCI, mediated devices) that may be exposed to VMs.",
