@@ -108,6 +108,10 @@ cr:
       ## guest-console-log container in virt-launcher pods
       guestConsoleLog: {}
   imagePullPolicy: IfNotPresent
+  ## Registry the operator uses for all KubeVirt images (virt-api, virt-handler, virt-launcher...),
+  ## e.g. a mirror "registry.example.com/kubevirt". Must match where launcher pods really pull from,
+  ## otherwise every VMI is flagged with the outdated launcher label. Empty = operator registry.
+  imageRegistry: ""
   ## Resource requests/limits for components deployed by virt-operator.
   ## Empty = operator defaults. Each entry is rendered as a strategic-merge
   ## patch in customizeComponents.patches (appended to any patches below).
