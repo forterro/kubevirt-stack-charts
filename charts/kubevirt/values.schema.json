@@ -508,6 +508,12 @@
             "Never"
           ]
         },
+        "imageRegistry": {
+          "title": "Image Registry",
+          "description": "Registry used by virt-operator for all KubeVirt component images (KubeVirt spec.imageRegistry). Empty = registry of the virt-operator image.",
+          "type": "string",
+          "default": ""
+        },
         "monitorNamespace": {
           "title": "Monitor Namespace",
           "description": "Namespace where monitoring resources (ServiceMonitors) are created. Leave empty to use the KubeVirt namespace.",
