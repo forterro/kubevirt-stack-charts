@@ -58,6 +58,10 @@ cr:
     ## cpu-model.node.kubevirt.io/<model>=true (e.g. EPYC-v4 keeps VMs on AMD).
     ## Empty = KubeVirt default (host-model).
     cpuModel: ""
+    ## How VM template changes reach running VMIs: LiveUpdate (CPU/memory hotplug,
+    ## volume migration with updateVolumesStrategy: Migration) or Stage (restart).
+    ## Empty = KubeVirt default.
+    vmRolloutStrategy: ""
     permittedHostDevices: {}
     ## Seccomp profile for virt-launcher pods.
     ## Example (kubevirt/kubevirt.json is the profile virt-handler installs on nodes):

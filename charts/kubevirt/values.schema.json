@@ -382,6 +382,17 @@
               "type": "string",
               "default": ""
             },
+            "vmRolloutStrategy": {
+              "title": "VM Rollout Strategy",
+              "description": "How VM template changes are applied to running VMIs. LiveUpdate is required for volume migration. Empty = KubeVirt default.",
+              "type": "string",
+              "enum": [
+                "",
+                "LiveUpdate",
+                "Stage"
+              ],
+              "default": ""
+            },
             "permittedHostDevices": {
               "title": "Permitted Host Devices",
               "description": "Host devices (PCI, mediated devices) that may be exposed to VMs.",
